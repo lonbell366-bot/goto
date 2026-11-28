@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "redpath",
+  "version": "${version}",
+  "name": "RedPath",
+  "description": "Chi duong toi toa do X Z bang duong mau do.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.redpath.RedPathMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
